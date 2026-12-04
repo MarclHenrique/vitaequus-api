@@ -28,10 +28,10 @@ public class OpenApiConfig {
     public static final String JWT_SECURITY_SCHEME = "bearerAuth";
 
     @Bean
-    public OpenAPI vitaEquusOpenApi() {
+    public OpenAPI equiManejoOpenApi() {
         return new OpenAPI()
                 .info(new Info()
-                        .title("VitaEquus API")
+                        .title("EquiManejo API")
                         .description("API para gestao reprodutiva, clinica e operacional de equinos.")
                         .version("v1"))
                 .components(new Components()

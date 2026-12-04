@@ -1,4 +1,4 @@
-# VitaEquus API
+# EquiManejo API
 
 ## Profiles e banco
 
